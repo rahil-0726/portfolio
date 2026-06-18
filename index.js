@@ -205,7 +205,7 @@ document.addEventListener('DOMContentLoaded', () => {
         'Interactive dashboard featuring search queries, tag filtering, and real-time status updates.',
         'Session security and route protection built directly on Flask backend decorators.'
       ],
-      repoLink: 'https://github.com/rahil-0726',
+      repoLink: 'https://github.com/rahil-0726/do-daily',
       liveLink: '#'
     },
     'portfolio': {

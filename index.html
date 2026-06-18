@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rahil Bhavsar - Premium Developer Portfolio showcasing full-stack projects, skills, and background.">
+  <title>Rahil Bhavsar | Developer Portfolio</title>
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Vanilla CSS Style -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Background Glows -->
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+
+  <!-- Toast Message -->
+  <div id="toast" class="toast-msg">Message sent successfully! ✨</div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="nav-logo">Rahil<span>.B</span></a>
+    <div class="menu-toggle" id="menu-toggle">
+      <i class="fas fa-bars"></i>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home">
+    <div class="hero-container">
+      <div class="hero-content">
+        <p class="hero-subtitle">Welcome to my space</p>
+        <h1 class="hero-title">Hi, I'm <br><span class="name">Rahil Bhavsar</span></h1>
+        <h3 class="hero-title" style="font-size: 1.8rem; margin-top: -0.5rem; margin-bottom: 1.5rem; font-weight: 600;">
+          I build <span id="typewriter" style="color: var(--accent-cyan);"></span><span style="color: var(--accent-cyan); animation: blink 0.7s infinite;">|</span>
+        </h3>
+        <p class="hero-description">
+          A passionate developer dedicated to building responsive, clean, and premium digital experiences. Specialize in full-stack Python architectures, databases, and engaging client interfaces.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn-premium btn-primary-glow">View Work <i class="fas fa-arrow-right"></i></a>
+          <a href="#contact" class="btn-premium btn-secondary-outline">Let's Talk</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="avatar-backdrop"></div>
+        <div class="avatar-frame">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 4c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm0 14c-2.03 0-4.43-.82-6.14-2.88C7.55 15.8 9.68 15 12 15s4.45.8 6.14 2.12C16.43 19.18 14.03 20 12 20z"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="section-header">
+      <h2 class="section-title">About Me</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          I am a software developer with a strong foundation in designing, constructing, and deploying web applications. My path involves transforming complex ideas into beautiful, robust, and functional code.
+        </p>
+        <p>
+          I have hands-on experience building backend APIs with Python/Flask, managing relational databases using SQLite and PostgreSQL, and writing interactive frontends. I'm always looking to master new technologies and build interfaces that amaze users.
+        </p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card">
+          <div class="stat-num">5+</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">10+</div>
+          <div class="stat-label">Technologies Mastered</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Clean Code Commitment</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">24/7</div>
+          <div class="stat-label">Continuous Learning</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="section-header">
+      <h2 class="section-title">Skills & Technologies</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <i class="fab fa-python"></i>
+        <span>Python</span>
+      </div>
+      <div class="skill-card">
+        <i class="fas fa-server"></i>
+        <span>Flask API</span>
+      </div>
+      <div class="skill-card">
+        <i class="fas fa-database"></i>
+        <span>SQL / PostgreSQL</span>
+      </div>
+      <div class="skill-card">
+        <i class="fab fa-js"></i>
+        <span>JavaScript</span>
+      </div>
+      <div class="skill-card">
+        <i class="fab fa-html5"></i>
+        <span>HTML5 & CSS3</span>
+      </div>
+      <div class="skill-card">
+        <i class="fab fa-git-alt"></i>
+        <span>Git & Github</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="section-header">
+      <h2 class="section-title">My Projects</h2>
+    </div>
+    <div class="projects-grid">
+      
+      <!-- Project 1: DO DAILY -->
+      <div class="project-card">
+        <div class="project-img-wrapper">
+          <i class="fas fa-list-check project-placeholder" style="color: var(--accent-cyan); opacity: 0.6;"></i>
+        </div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span class="project-tag">Flask</span>
+            <span class="project-tag">SQLAlchemy</span>
+            <span class="project-tag">PostgreSQL</span>
+            <span class="project-tag">JWT</span>
+            <span class="project-tag">Bcrypt</span>
+          </div>
+          <h3 class="project-title">DO DAILY - Task Manager</h3>
+          <p class="project-description">
+            A full-stack task manager application featuring user authentication, session-based routing, and a clean SQLite/PostgreSQL database synchronization engine. Integrates search querying, status checking, JWT access tokens, and interactive UI alerts.
+          </p>
+          <div class="project-links">
+            <a href="#" class="project-link"><i class="fab fa-github"></i> Repository</a>
+            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2: Interactive Portfolio -->
+      <div class="project-card">
+        <div class="project-img-wrapper">
+          <i class="fas fa-laptop-code project-placeholder" style="color: var(--accent-purple); opacity: 0.6;"></i>
+        </div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span class="project-tag">HTML5</span>
+            <span class="project-tag">Vanilla CSS</span>
+            <span class="project-tag">JavaScript</span>
+          </div>
+          <h3 class="project-title">Developer Portfolio</h3>
+          <p class="project-description">
+            A premium, single-page, glassmorphic portfolio site designed to wow users. Hand-crafted using CSS variables, floating blur blobs, custom scrollbars, typewriter animations, responsive navigation menus, and dynamic form validation.
+          </p>
+          <div class="project-links">
+            <a href="#" class="project-link"><i class="fab fa-github"></i> Source</a>
+            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3: Next Big Idea -->
+      <div class="project-card">
+        <div class="project-img-wrapper">
+          <i class="fas fa-code-merge project-placeholder"></i>
+        </div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span class="project-tag">Upcoming</span>
+            <span class="project-tag">Idea</span>
+          </div>
+          <h3 class="project-title">New Project Concept</h3>
+          <p class="project-description">
+            Planning a new interactive project utilizing Web APIs, advanced state management, and real-time operations. This card serves as a placeholder to be updated once development is complete.
+          </p>
+          <div class="project-links">
+            <span class="project-link" style="color: var(--text-muted); cursor: not-allowed;"><i class="fas fa-lock"></i> Under construction</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="section-header">
+      <h2 class="section-title">Get In Touch</h2>
+    </div>
+    <div class="contact-container">
+      <div class="contact-info-panel">
+        <h3>Let's collaborate!</h3>
+        <p style="color: var(--text-muted); margin-bottom: 1.5rem;">
+          If you have a project idea, a job opening, or just want to connect, feel free to drop a message. I will get back to you as soon as possible.
+        </p>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div class="contact-text">
+            <h4>Email</h4>
+            <p>rahil.bhavsar@example.com</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="contact-text">
+            <h4>Location</h4>
+            <p>India</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <input type="text" class="form-control" placeholder="Your Name" required id="form-name">
+        </div>
+        <div class="form-group">
+          <input type="email" class="form-control" placeholder="Your Email" required id="form-email">
+        </div>
+        <div class="form-group">
+          <textarea class="form-control" placeholder="Your Message" required id="form-message"></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Send Message <i class="fas fa-paper-plane" style="margin-left: 0.4rem;"></i></button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-text">
+      &copy; 2026 Rahil Bhavsar. All rights reserved.
+    </div>
+    <div class="footer-socials">
+      <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+      <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+    </div>
+  </footer>
+
+  <!-- Typing Cursor Anim Helper -->
+  <style>
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+  </style>
+
+  <!-- Script File -->
+  <script src="index.js"></script>
+</body>
+</html>

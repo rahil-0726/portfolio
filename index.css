@@ -537,6 +537,11 @@ section {
   align-items: center;
   gap: 0.4rem;
   transition: var(--transition);
+  background: transparent;
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+  padding: 0;
 }
 
 .project-link:hover {
